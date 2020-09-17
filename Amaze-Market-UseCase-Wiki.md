@@ -46,7 +46,7 @@
 back-to-top, about, closure, businesses, copyright 순서대로 구성된다.
 
 * back-to-top
-1.클릭하면 스크롤 최상단으로 이동해야 한다.
+1. 클릭하면 스크롤 최상단으로 이동해야 한다.
 2. Hover효과가 있어야 한다.
 
 * about
