@@ -42,6 +42,22 @@
 1. hover시 테두리 효과가 있어야 한다.
 2. 클릭시 [검색결과] 페이지로 이동한다.
 
+### Footer
+back-to-top, about, closure, businesses, copyright 순서대로 구성된다.
+
+* back-to-top
+1.클릭하면 스크롤 최상단으로 이동해야 한다.
+2. Hover효과가 있어야 한다.
+
+* about
+1. 메뉴는 회의에 따른다. 
+
+* businesses
+1. 메뉴는 회의에 따른다.
+
+* copyright
+1. 내용은 회의에 따른다.
+
 ## 검색결과
 subnavigation, productlist, recentview 로 구성된다.
 * subnavigation
