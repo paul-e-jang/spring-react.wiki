@@ -60,53 +60,53 @@ subnavigation, productlist, recentview 로 구성된다.
 
 ## 상세페이지
 look, briefing, stage, quration, content, QNA, review로 구성된다
-*look
+* look
 1. 화면 좌측에 위치한다.
 2. 이미지 hover시 확대 이미지가 표기되어야 한다.
 3. 다른 이미지는 hover로만 작동하며 클릭은 작동하지 않는다.
 
-*briefing
+* briefing
 1. 화면 중앙에 위치한다.
 2. 옵션 목록이 로드되며 설정할 수 있어야 한다.
 3. 예상 도착일이 표기되어야 한다.
 4. 상품평점이 있어야 한다.
 5. 상품에 대한 모든 요약 정보를 최대한 간략하게 담고 있어야 한다.
 
-*stage
+* stage
 1. 화면 우측에 위치한다.
 2. 최종 가격이 표기되며 수량을 설정할 수 있다.
 3. 배송 지역이 표기된다.
 
 
-*quration
+* quration
 1. 상기 3개 컴포넌트 하위에 위치한다.
 2. 제목과 함께 가로 리스트로 표기된다.
 3. 3건의 큐레이션이 게시된다
 
-*content
+* content
 1. 사용자가 게시판 상품에 대한 landing page가 있는 공간이다.
 
-*QNA
+* QNA
 1. content하단에 위치한다.
 2. 상품에 대한 질문 답변에 대한 게시판
 
-*review
+* review
 1. QNA하단에 위치한다. 
 2. customer image와 글이 위치하는 게시판 형태
  
 ## 장바구니
 cart, quration, stage로 구성된다.
 
-*cart
+* cart
 1. 장바구니 상품이 담기는 메인 페이지로 좌측에 위치한다.
 2. 장바구니 안의 상품 및 수량을 선택 할 수 있어야 하고 금액이 즉시 반영되어야 한다.
 3. 장바구니 안의 상품을 삭제할 수 있다.
 
-*quration
+* quration
 1. cart 하단에 위치한다.
 2. 3건의 quration 컴포넌트를 호출한다.
 
-*stage
+* stage
 1. 금액을 확인할 수 있어야 하며 proceed to checkout을 누르면 체크아웃화면으로 이동한다.
 2. 남은 공간은 수직 quration을 호출한다.
 
