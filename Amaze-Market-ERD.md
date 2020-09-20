@@ -44,6 +44,7 @@
 * Review_Id : 리뷰 PK 값
 
 **Review**
+* Review_Id : 리뷰의 PK
 * Reviewer : Member 테이블의 고유키 FK
 * Review_Thumbnaiil : 리뷰의 썸네일 파일명
 * Review_Score : 리뷰 점수
@@ -62,11 +63,11 @@
 * Order_status : 주문상태
 
 **Purchase_connect_Detail**
-* Purchse_Id : 주문번호
+* Purchse_Id : 주문번호 PK
 * Purch_Detail_Id : 주문상세테이블 PK
 
 **Purchase_Detail**
-* Purch_Detail_Id : 주문상세번호
+* Purch_Detail_Id : 주문상세번호(추후 주문번호와 FK 될 가능성이 높음)
 * Member_Id : 멤버테이블과 FK
 * Delivery_Id : 배송 테이블 FK
 * Payment_Id : 결제 테이블 FK
