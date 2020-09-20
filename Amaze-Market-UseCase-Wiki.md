@@ -1,4 +1,6 @@
 # 유스케이스
+![usecase.png](/diagrams/usecase.png)
+
 ## 공통
 ### Header
 * Search Bar:
