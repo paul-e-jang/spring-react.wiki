@@ -42,8 +42,8 @@
 * Order_status : 주문상태
 
 **Purchase_connect_Detail**
-*Purchse_Id : 주문번호*
-*Purch_Detail_Id : 주문상세테이블 PK*
+* Purchse_Id : 주문번호
+* Purch_Detail_Id : 주문상세테이블 PK
 
 **Purchase_Detail**
 * Purch_Detail_Id : 주문상세번호
