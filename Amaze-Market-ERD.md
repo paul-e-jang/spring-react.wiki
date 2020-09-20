@@ -1,4 +1,4 @@
-#상품정보#
+## 상품정보
 **Product**
 * Prod_Id : 상품 정보 
 * Prod_name : 상품명
