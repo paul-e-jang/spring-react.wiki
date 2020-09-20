@@ -1,5 +1,5 @@
 # 유스케이스
-![usecase.png](https://github.com/bashpound/spring-react/diagrams/usecase.png)
+![usecase.png](https://github.com/bashpound/spring-react/blob/master/diagrams/usecase.png)
 
 ## 공통
 ### Header
