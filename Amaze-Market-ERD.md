@@ -1,4 +1,9 @@
 ## 계정관련 필요 table Listup
+
+**ERD 윤곽
+![](https://github.com/soominJung0413/Start-Vue.js-/blob/master/ERD_temp.JPG)
+
+
 **회원: member**
 * 필요컬럼: 고객아이디, 비밀번호, 이름, 이메일, 성별, 주민번호앞6자리, 전화번호, 회원가입일, 판매가능여부, 등급, 회원탈퇴여부, 탈퇴일
 (판매가능여부 컬럼에 따라 판매자로도 등록할 수 있게 함)
