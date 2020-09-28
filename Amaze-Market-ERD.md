@@ -1,6 +1,4 @@
 ## 계정관련 필요 table Listup
-
-**ERD 윤곽
 ![](https://github.com/soominJung0413/Start-Vue.js-/blob/master/ERD_temp.JPG)
 
 
