@@ -1,5 +1,5 @@
 ## 계정관련 필요 table Listup
-![](https://github.com/soominJung0413/SpringWebProject/blob/master/ERD_temp.JPG)
+![](https://github.com/soominJung0413/Start-Vue.js-/blob/master/erd.PNG)
 
 
 **회원: member**
