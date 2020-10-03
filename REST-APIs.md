@@ -14,7 +14,10 @@ please refer to classpath:/apis
 - Response: JSON(user info or exception)
 
 ### Product List
-yada yada
+- Service: ProductService
+- Endpoint: /api/productList/{pid}
+- Request: pid
+- Response: JSON
 ***
 
 ***
