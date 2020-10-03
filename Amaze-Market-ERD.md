@@ -1,25 +1,22 @@
 ## 계정관련 필요 table Listup
 ![](https://github.com/soominJung0413/Start-Vue.js-/blob/master/erd.PNG)
 
-
 **회원: member**
-* 필요컬럼: 고객아이디, 비밀번호, 이름, 이메일, 성별, 주민번호앞6자리, 전화번호, 회원가입일, 판매가능여부, 등급, 회원탈퇴여부, 탈퇴일
+* 필요컬럼: 고객아이디, 비밀번호, 이름, 이메일, 성별, 주민번호 앞6자리, 전화번호, 회원가입일, 판매가능여부, 등급, 회원탈퇴여부, 탈퇴일
 (판매가능여부 컬럼에 따라 판매자로도 등록할 수 있게 함)
-* username, password, name, email, gender, birth, phone, enrollDate, seller, level, delFlag, deleteDate
+* username, password, name, email, gender, birth, phone, *enrollDate, seller, *level, *delFlag, *deleteDate
 
 **배송지: delivery**
-* 필요컬럼: 고객아이디, 주배송지, 부배송지
-* username, mainAddress, subAddress
+* 필요컬럼: 고객아이디, 우편번호, 동, 상세주소, 주배송지
+* username, zipcode, address1, address2, main_address
 
 **관리자: admin**
 * 필요컬럼: 관리자아이디, 비밀번호, 이름, 등급
 * username, password, name, level
 
 **고객불만신고: complain**
-* 필요컬럼: 고객아이디, 고객불만내용, 신고일, 답변내용, 답변일
-* username, complain, regDate, answer, ansDate
-
-
+* 필요컬럼: 고객아이디, 제목, 내용, 신고일, 답변, 답변일
+* username, subject, context, *regDate, answer, *ansDate
 
 ## 상품정보
 **Product**
@@ -35,5 +32,5 @@
 * order_num, member_id, prod_id, purchaseDate, arrive
 
 **shipping_information**
-* 필요컬럼: 배송번호, 주문번호, 수령자명, 운송수단, 요소기간, 배송여부
-* num, order_num, member_id, method, duration, complete
+* 필요 컬럼: 상품 번호, 상품명, 주문자, 주문번호, 운송사, 송장번호, 배송상태
+* product_ud, product_name, member_id, order_number, Courier, parcel_number, delivery_state
