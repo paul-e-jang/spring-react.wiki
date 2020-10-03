@@ -16,8 +16,8 @@ please refer to classpath:/apis
 
 ### Product List
 - Service: ProductService
-- Endpoint: /api/productList/{pid}
-- Request: pid
+- Endpoint: /api/SearchResult?key=:key
+- Request: key
 - Response: JSON
 
 ### Curation
