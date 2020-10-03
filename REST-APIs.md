@@ -1,10 +1,20 @@
 # THIS PAGE introduces REST service apis at spring-boot
 please refer to classpath:/apis
 
-## 1. Services
-### A. Someting related to i
+### Authentication
+- Service: (spring security)
+- Endpoint: /api/authorization
+- Request: Form(username[emailAddress/username], passsword)
+- Response: JSON(user info or exception)
+
+### Register
+- Service: MemberService
+- Endpoint: /api/register
+- Request: Form(id, pw, name, email, gender, birth, phone, seller, level, delFlag, deleteDate)
+- Response: JSON(user info or exception)
+
+### Product List
 yada yada
-### B. Someting related to j
-yada yada
-### C. Someting related to k
-yada yada
+***
+
+***
