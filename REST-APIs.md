@@ -7,9 +7,9 @@ please refer to classpath:/apis
 - Request: Form(username[emailAddress/username], passsword)
 - Response: JSON(user info or exception)
 
-### Register
+### MemberRegister
 - Service: MemberService
-- Endpoint: /api/register
+- Endpoint: /api/MemberRegister
 - Request: Form(username, password, name, email, gender, birth, phone, *enrollDate, seller, *level, *delFlag, *deleteDate)
 * *=Generated Value
 - Response: JSON(user info or exception)
@@ -31,3 +31,14 @@ please refer to classpath:/apis
 - Endpoint: /api/cart
 - Request: id
 - Response: JSON
+
+### ProductDetail
+- Service: ProductService
+- Endpoint: /api/details
+- Request: product_id
+- Response: JSON
+
+### DeliveryRegister
+- Service: DeliveryService
+- Endpoint: /api/delivery
+- Request: form(username, zipcode, name_of_delivery, address1, address2, is_main_address)
