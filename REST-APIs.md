@@ -10,7 +10,8 @@ please refer to classpath:/apis
 ### Register
 - Service: MemberService
 - Endpoint: /api/register
-- Request: Form(id, pw, name, email, gender, birth, phone, seller, level, delFlag, deleteDate)
+- Request: Form(username, password, name, email, gender, birth, phone, *enrollDate, seller, *level, *delFlag, *deleteDate)
+* *=Generated Value
 - Response: JSON(user info or exception)
 
 ### Product List
@@ -18,6 +19,15 @@ please refer to classpath:/apis
 - Endpoint: /api/productList/{pid}
 - Request: pid
 - Response: JSON
-***
 
-***
+### Curation
+- Service: ProductService
+- Endpoint: /api/Curation/{pid}
+- Request: pid
+- Response: JSON 
+
+### Cart
+- Service: MemberService
+- Endpoint: /api/cart
+- Request: id
+- Response: JSON
