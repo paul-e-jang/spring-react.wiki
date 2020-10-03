@@ -4,11 +4,11 @@
 **회원: member**
 * 필요컬럼: 고객아이디, 비밀번호, 이름, 이메일, 성별, 주민번호 앞6자리, 전화번호, 회원가입일, 판매가능여부, 등급, 회원탈퇴여부, 탈퇴일
 (판매가능여부 컬럼에 따라 판매자로도 등록할 수 있게 함)
-* username, password, name, email, gender, birth, phone, *enrollDate, seller, *level, *delFlag, *deleteDate
+* username, password, name, email, gender, birth, phone, *enrollDate, is_seller, *level, *delFlag, *deleteDate
 
 **배송지: delivery**
 * 필요컬럼: 고객아이디, 우편번호, 동, 상세주소, 주배송지
-* username, zipcode, address1, address2, main_address
+* username, zipcode, address1, address2, is_main_address
 
 **관리자: admin**
 * 필요컬럼: 관리자아이디, 비밀번호, 이름, 등급
