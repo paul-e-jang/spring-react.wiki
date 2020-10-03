@@ -28,14 +28,14 @@ please refer to classpath:/apis
 
 ### Cart
 - Service: MemberService
-- Endpoint: /api/cart
-- Request: id
+- Endpoint: /api/cart/{member.id}
+- Request: member.id
 - Response: JSON
 
 ### ProductDetail
 - Service: ProductService
-- Endpoint: /api/details
-- Request: product_id
+- Endpoint: /api/details/{product.id}
+- Request: product.id
 - Response: JSON
 
 ### DeliveryRegister
