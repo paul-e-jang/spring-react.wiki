@@ -18,7 +18,7 @@ please refer to classpath:/apis
 - Service: ProductService
 - Endpoint: /api/SearchResult?key=:key
 - Request: key
-- Response: JSON
+- Response: JSON -> return List<Product>
 
 ### Curation
 - Service: ProductService
