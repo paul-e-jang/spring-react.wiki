@@ -33,4 +33,4 @@
 
 **shipping_information**
 * 필요 컬럼: 상품 번호, 상품명, 주문자, 주문번호, 운송사, 송장번호, 배송상태
-* product_id, product_name, member_id, order_number, Courier, parcel_number, delivery_state
+* *id, *shppingNumber, *ProdNumber, *username, *orderNumber, *Courier, *parcel_number, *delivery_state
