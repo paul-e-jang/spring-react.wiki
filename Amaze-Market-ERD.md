@@ -27,7 +27,7 @@
 * 필요컬럼: 리뷰번호, 상품번호, 작성자이름, 썸네일명, 점수, 게시일, 내용
 * *id, Prod_number, reviewer, *thumbnail, score, *regDate, content
 
-**Purchase
+**Purchase**
 * 필요컬럼 : 주문번호, 유저이름, 상품번호, 구매일, 도착여부
 * *id, *orderNumber, *username, *ProdNumber, *purchaseDate, *arrive
 
