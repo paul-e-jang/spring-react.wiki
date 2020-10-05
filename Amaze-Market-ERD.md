@@ -8,7 +8,7 @@
 
 **배송지: delivery**
 * 필요컬럼: 고객아이디, 배송지이름, 우편번호, 동, 상세주소, 주배송지
-* username, zipcode, name_of_delivery, address1, address2, is_main_address
+* *username, zipcode, name_of_delivery, address1, address2, *is_main_address
 
 **관리자: admin**
 * 필요컬럼: 관리자아이디, 비밀번호, 이름, 등급
