@@ -21,7 +21,7 @@
 ## 상품정보
 **Product**
 * 필요컬럼: 상품번호 , 상품명, 썸네일명, 판매자, 등록일, 재고량, 가격, 옵션
-* number, name, thumbnail, seller, *regDate, stock, price, option
+* number, name, *thumbnail, *seller, *regDate, stock, price, option
 
 **Review**
 * 필요컬럼: 리뷰번호, 상품번호, 작성자이름, 썸네일명, 점수, 게시일, 내용
