@@ -16,7 +16,7 @@
 
 **고객불만신고: complain**
 * 필요컬럼: 고객아이디, 제목, 내용, 신고일, 답변, 답변일
-* username, subject, context, *regDate, answer, *ansDate
+* *username, subject, context, *regDate, answer, *ansDate
 
 ## 상품정보
 **Product**
