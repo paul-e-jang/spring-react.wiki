@@ -25,7 +25,7 @@
 
 **Review**
 * 필요컬럼: 리뷰번호, 상품번호, 작성자이름, 썸네일명, 점수, 게시일, 내용
-* id, number, reviewer, thumbnail, score, *regDate, content
+* id, Prod_number, reviewer, *thumbnail, score, *regDate, content
 
 **shipping_information**
 * 필요 컬럼: 상품 번호, 상품명, 주문자, 주문번호, 운송사, 송장번호, 배송상태
