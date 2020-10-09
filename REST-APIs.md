@@ -14,6 +14,13 @@ please refer to classpath:/apis
 * *=Generated Value
 - Response: JSON(user info or exception)
 
+### ProductRegister
+- Service: ProductService
+- Endpoint: /api/ProductRegister
+- Request: Form(productName, thumbImage, stock, price, category, username)
+* *=Generated Value
+- Response: JSON
+
 ### Product List
 - Service: ProductService
 - Endpoint: /api/SearchResult?key=:key
