@@ -14,12 +14,15 @@ please refer to classpath:/apis
 * *=Generated Value
 - Response: JSON(user info or exception)
 
-### ProductRegister
+### Product List
 - Service: ProductService
-- Endpoint: /api/ProductRegister
-- Request: Form(productName, thumbImage, stock, price, category, username)
-* *=Generated Value
-- Response: JSON
+- Endpoint: /api/SearchResult?key=:key
+- Request: key
+- Response: JSON -> return List<Product>
+
+### LoadUseranme
+- Endpoint: /api/fetchUser
+- Response: JSON( username : String , authenticated : boolean )
 
 ### Product List
 - Service: ProductService
