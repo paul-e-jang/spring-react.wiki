@@ -10,7 +10,7 @@ please refer to classpath:/apis
 ### MemberRegister
 - Service: MemberService
 - Endpoint: /api/MemberRegister
-- Request: Form(username, password, name, email, gender, birth, phone, *enrollDate, seller, *level, *delFlag, *deleteDate)
+- Request: Form(username, password, name, emailAddress, gender, birth, phone, *enrollDate, seller, *level, *delFlag, *deleteDate)
 * *=Generated Value
 - Response: JSON(user info or exception)
 
