@@ -1,13 +1,13 @@
 # THIS PAGE introduces REST service apis at spring-boot
 please refer to classpath:/apis
 
-### Authentication
+### Authentication (완료)
 - Service: (spring security)
 - Endpoint: /api/authorization
 - Request: Form(username[emailAddress/username], passsword)
 - Response: JSON(user info or exception)
 
-### MemberRegister
+### MemberRegister (완료)
 - Service: MemberService
 - Endpoint: /api/MemberRegister
 - Request: Form(username, password, name, emailAddress, gender, birth, phone, *enrollDate, seller, *level, *delFlag, *deleteDate)
@@ -20,7 +20,7 @@ please refer to classpath:/apis
 - Request: key
 - Response: JSON -> return List<Product>
 
-### LoadUseranme
+### LoadUseranme (완료)
 - Endpoint: /api/fetchUser
 - Response: JSON( username : String , authenticated : boolean )
 
@@ -48,7 +48,7 @@ please refer to classpath:/apis
 - Request: product.id
 - Response: JSON
 
-### DeliveryRegister
+### DeliveryRegister (완료)
 - Service: DeliveryService
 - Endpoint: /api/delivery
 - Request: form(username, zipcode, name_of_delivery, address1, address2, is_main_address)
