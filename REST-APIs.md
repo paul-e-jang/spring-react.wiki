@@ -20,7 +20,7 @@ please refer to classpath:/apis
 - Request: key
 - Response: JSON -> return List<Product>
 
-### LoadUseranme (완료)
+### LoadUsername (완료)
 - Endpoint: /api/fetchUser
 - Response: JSON( username : String , authenticated : boolean )
 
