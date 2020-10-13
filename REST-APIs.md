@@ -27,7 +27,7 @@ please refer to classpath:/apis
 ### Product Register
 - Service: ProductService
 - Endpoint: /api/ProductRegister
-- Request: form(prodName, thumbImage, stock, price, category, username)
+- Request: form(prodName, thumbImage, stock, price, category, username) *추후 form에 options 추가하고, ProductRegister에서 db에 저장하는 것 추가 필요
 
 ### File Upload
 - Service: ProductService
@@ -61,7 +61,7 @@ please refer to classpath:/apis
 - Service: ProductService
 - Endpoint: /api/details/{product.id}
 - Request: product.id
-- Response: JSON -> {"options": "내용"}으로 출력되는 것으로 구현되었으나, 현재 Product Register에는 form에 options가 빠져 있어 미구현함 (구현필요)
+- Response: JSON -> {"options": "내용"}으로 출력되는 것으로 구현되어 있으나, 현재 Product Register에는 form에 options가 빠져 있어 미구현함 (구현필요)
 
 ### DeliveryRegister (완료)
 - Service: DeliveryService
