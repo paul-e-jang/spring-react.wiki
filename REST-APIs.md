@@ -66,4 +66,4 @@ please refer to classpath:/apis
 ### DeliveryRegister (완료)
 - Service: DeliveryService
 - Endpoint: /api/delivery
-- Request: form(username, zipcode, name_of_delivery, address1, address2, is_main_address)
+- Request: form({"member" : {"username"},"zipcode","nameOfDelivery","address1","address2","mainAddress"}) 
