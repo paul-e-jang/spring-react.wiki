@@ -14,15 +14,30 @@ please refer to classpath:/apis
 * *=Generated Value
 - Response: JSON(user info or exception)
 
-### Product List
-- Service: ProductService
-- Endpoint: /api/SearchResult?key=:key
-- Request: key
-- Response: JSON -> return List<Product>
-
 ### LoadUsername (완료)
 - Endpoint: /api/fetchUser
 - Response: JSON( username : String , authenticated : boolean )
+
+### Get Member
+- Service: MemberService
+- Endpoint: /api/getMember?username=:username
+- Request: username
+- Response: JSON -> Member객체
+
+### Product Register
+- Service: ProductService
+- Endpoint: /api/ProductRegister
+- Request: form(prodName, thumbImage, stock, price, category, username)
+
+### File Upload
+- Service: ProductService
+- Endpoint: /api/fileUpload
+- Request: form(file, username, pid) *현재는 form(file)만 받도록 되어 있음
+
+### All Product List
+- Service: ProductService
+- Endpoint: /api/listProductAll
+- Response: JSON -> return List<Product>
 
 ### Product List
 - Service: ProductService
@@ -46,7 +61,7 @@ please refer to classpath:/apis
 - Service: ProductService
 - Endpoint: /api/details/{product.id}
 - Request: product.id
-- Response: JSON
+- Response: JSON -> {"options": "내용"}으로 출력되는 것으로 구현되었으나, 현재 Product Register에는 form에 options가 빠져 있어 미구현함 (구현필요)
 
 ### DeliveryRegister (완료)
 - Service: DeliveryService
