@@ -53,9 +53,10 @@ please refer to classpath:/apis
 
 ### Cart
 - Service: MemberService
-- Endpoint: /api/cart/{member.id}
-- Request: member.id
-- Response: JSON
+- Endpoint: /api/getCart/{username}
+- method:post
+- Request: username
+- Response: JSON -> List<Products>
 
 ### ProductDetail
 - Service: ProductService
