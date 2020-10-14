@@ -32,7 +32,7 @@ please refer to classpath:/apis
 ### File Upload
 - Service: ProductService
 - Endpoint: /api/fileUpload
-- Request: form(file, username, pid) *현재는 form(file)만 받도록 되어 있음
+- Request: form(file, category)
 
 ### All Product List
 - Service: ProductService
