@@ -27,7 +27,7 @@ please refer to classpath:/apis
 ### Product Register
 - Service: ProductService
 - Endpoint: /api/ProductRegister
-- Request: form(prodName, thumbImage, stock, price, category, username) *추후 form에 options 추가하고, ProductRegister에서 db에 저장하는 것 추가 필요
+- Request: form(prodName, thumbImage, stock, price, category, username)
 
 ### File Upload
 - Service: ProductService
