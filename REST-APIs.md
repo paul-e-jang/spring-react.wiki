@@ -22,7 +22,7 @@ please refer to classpath:/apis
 - Service: MemberService
 - Endpoint: /api/getMember?username=:username
 - Request: username
-- Response: JSON -> Member객체
+- Response: JSON -> return member
 
 ### Product Register
 - Service: ProductService
