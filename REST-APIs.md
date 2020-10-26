@@ -51,12 +51,12 @@ please refer to classpath:/apis
 - Request: pid
 - Response: JSON 
 
-### Cart
+### Cart (완료)
 - Service: MemberService
 - Endpoint: /api/getCart/{username}
-- method:post
+- method: post
 - Request: username
-- Response: JSON -> List<Products>
+- Response: JSON -> List<Cart>
 
 ### ProductDetail
 - Service: ProductService
