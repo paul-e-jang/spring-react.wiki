@@ -1,5 +1,5 @@
 ## 계정관련 필요 table Listup
-![](https://github.com/soominJung0413/SpringWebProject/blob/master/ERD_temp.JPG)
+![](https://github.com/bashpound/spring-react/blob/master/src/main/resources/table/%ED%85%8C%EC%9D%B4%EB%B8%94%20ERD.JPG)
 
 **회원: member**
 * 필요컬럼: 고객아이디, 비밀번호, 이름, 이메일, 성별, 주민번호 앞6자리, 전화번호, 회원가입일, 판매가능여부, 등급, 회원탈퇴여부, 탈퇴일
